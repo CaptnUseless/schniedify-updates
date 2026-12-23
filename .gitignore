@@ -1,0 +1,5 @@
+# Nur Release-Artefakte und Metadaten — kein Quellcode, keine Secrets
+*.jks
+*.keystore
+*.env
+local.properties
