@@ -8,8 +8,10 @@ Release-Historie für dieses Repo (APK + `latest.json`). Verfahren: siehe
   auf Secrets geprüft (nur Doku-Dateien).
 - `latest.json` + `releases/SchniediFy-v1.18.0-debug.apk` (SHA-256 in
   latest.json gepflegt).
-- Zweck: End-to-End-Test des In-App-Updates (Gerät hat v1.17.0 → erkennt das
-  Update, lädt mit SHA-256-Prüfung und installiert per Knopfdruck).
+- **End-to-End am Redmi verifiziert (2026-12-23):** v1.17.0 → Update erkannt
+  (Datum/Größe/Notes) → Download mit Fortschritt + SHA-256-Prüfung →
+  „Jetzt installieren" → MIUI-Berechtigung + Play-Protect-Scan →
+  System-Installer → v1.18.0/vc27 installiert → „✓ v1.18.0 ist aktuell."
 - Inhalt gegenüber v1.17.0: nur Versions-Bump (Feature-Release war v1.17.0).
 
 ## v1.17.0 — 2026-12-23 (nur Testgerät/Simon-Direktversand, nicht hier veröffentlicht)
