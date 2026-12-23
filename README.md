@@ -17,3 +17,4 @@ Der Quellcode liegt im separaten, privaten Repository `schniedify`.
 ## Geplantes Update-Verfahren
 
 Siehe `docs/UPDATE-VERFAHREN.md`.
+<!-- Backup-Pipeline-Test 1798044880 -->
