@@ -1,0 +1,9 @@
+{
+  "versionName": "1.18.0",
+  "versionCode": 27,
+  "apk": "releases/SchniediFy-v1.18.0-debug.apk",
+  "sha256": "e9fe76e3bee850dcfbe9666f614e724a27c318f71122803fa0dd16121a5dc2fc",
+  "sizeBytes": 27445408,
+  "released": "2026-12-23",
+  "notes": "Erstes Release über das Update-Repo: In-App-Update (v1.17.0) ist live — Einstellungen → UPDATE prüfen und mit einem Knopf aktualisieren."
+}

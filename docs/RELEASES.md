@@ -3,11 +3,14 @@
 Release-Historie für dieses Repo (APK + `latest.json`). Verfahren: siehe
 `UPDATE-VERFAHREN.md`. **Keine APK ohne Freigabe von Simon veröffentlichen.**
 
-## v1.18.0 — ausstehend
-- Erster Release über dieses Repo (`latest.json` + APK) — wartet auf die
-  Entscheidung zum Repo-Zugang (öffentlich / Token / eigener Server).
-- Zweck: End-to-End-Test des In-App-Updates (Gerät hat v1.17.0 → muss das
-  Update erkennen, laden (SHA-256) und installieren).
+## v1.18.0 — 2026-12-23 (ERSTES Release über dieses Repo)
+- Repo auf Simons Freigabe öffentlich geschaltet (2026-12-23); Historie vorher
+  auf Secrets geprüft (nur Doku-Dateien).
+- `latest.json` + `releases/SchniediFy-v1.18.0-debug.apk` (SHA-256 in
+  latest.json gepflegt).
+- Zweck: End-to-End-Test des In-App-Updates (Gerät hat v1.17.0 → erkennt das
+  Update, lädt mit SHA-256-Prüfung und installiert per Knopfdruck).
+- Inhalt gegenüber v1.17.0: nur Versions-Bump (Feature-Release war v1.17.0).
 
 ## v1.17.0 — 2026-12-23 (nur Testgerät/Simon-Direktversand, nicht hier veröffentlicht)
 - In-App-Update: Einstellungen → UPDATE — Auto-Check der `latest.json`,

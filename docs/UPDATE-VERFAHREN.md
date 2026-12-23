@@ -3,10 +3,11 @@
 > **Status 2026-12-23:** Die App-seitige Integration ist fertig (v1.17.0:
 > `UpdateStore.kt` + Abschnitt „UPDATE" in den Einstellungen — Auto-Check beim
 > Öffnen, Statusanzeige, Download mit SHA-256-Prüfung, Installation per
-> Knopfdruck über den System-Installer). **Offen ist nur der Repo-Zugang:**
-> Dieses Repo ist privat, die App kann `latest.json` + APKs ohne Zugangsdaten
-> nicht laden. Entscheidung ausstehend (Simon): Repo öffentlich schalten /
-> Read-only-Token in der App / Auslieferung über eigenen Server.
+> Knopfdruck über den System-Installer).
+>
+> **Repo-Zugang gelöst (Simon freigegeben, 2026-12-23):** Dieses Repo ist
+> jetzt **öffentlich**. Die App lädt `latest.json` + APK ohne Token von der
+> Raw-URL. Erster Release: v1.18.0 (siehe RELEASES.md).
 
 ## Grundidee
 
