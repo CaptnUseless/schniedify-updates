@@ -1,9 +1,9 @@
 {
-  "versionName": "1.18.0",
-  "versionCode": 27,
-  "apk": "releases/SchniediFy-v1.18.0-debug.apk",
-  "sha256": "e9fe76e3bee850dcfbe9666f614e724a27c318f71122803fa0dd16121a5dc2fc",
-  "sizeBytes": 27445408,
-  "released": "2026-12-23",
-  "notes": "Erstes Release über das Update-Repo: In-App-Update (v1.17.0) ist live — Einstellungen → UPDATE prüfen und mit einem Knopf aktualisieren."
+  "versionName": "1.19.0",
+  "versionCode": 28,
+  "apk": "releases/SchniediFy-v1.19.0-debug.apk",
+  "sha256": "bc6e0a5f18cf4743cde5217856550d6ba7d87f65661f65b354a6583679bd75fc",
+  "sizeBytes": 27461788,
+  "released": "2026-12-24",
+  "notes": "UX-Optimierungen: 2-zeilige Titel in allen Songlisten, Lauter/Leiser-Regler im Vollbild-Player (persistiert), neu eingefügte Songs ganz oben in Playlists/Favoriten, „Das könnte dir gefallen“ (Mix aus Favoriten, eigener Tab + ersetzt den leeren Suche-Zustand)."
 }
