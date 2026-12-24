@@ -3,6 +3,13 @@
 Release-Historie für dieses Repo (APK + `latest.json`). Verfahren: siehe
 `UPDATE-VERFAHREN.md`. **Keine APK ohne Freigabe von Simon veröffentlichen.**
 
+## v1.20.0 — 2026-12-24 (Release über dieses Repo, Freigabe Simon per Telegram)
+- `latest.json` + `releases/SchniediFy-v1.20.0-debug.apk` (SHA-256 `bfeebc1cc74ebf97ce86139a14912b596e7aa475ec724f2ee694f06f8f64e5a9`; versionCode 29, versionName 1.20.0 per `aapt2 dump badging` verifiziert).
+- Inhalt gegenüber v1.19.0: **Update-Badge am Zahnrad** — kleines grünes „i“ (KamonGreen) oben rechts im Zahnrad-Icon in der Top-Bar, sobald ein Update verfügbar ist (States Available/Downloading/ReadyToInstall); der Update-Check läuft dadurch schon beim App-Start und nicht mehr erst beim Öffnen der Einstellungen.
+- Quelle: Tag `v1.20.0` im Repo `CaptnUseless/schniedify`.
+- Am Redmi (Testgerät Nr. 2) verifiziert: Badge wird bei verfügbarem Update (testweise vc30-Eintrag) korrekt oben rechts am Zahnrad gerendert (Pixel-Prüfung: KamonGreen #1DB954), Zahnrad-Tap öffnet unverändert die Einstellungen, UPDATE-Sektion zeigt das Update; bei Stand „up to date“ kein Badge.
+- Prozedur wie bei v1.18.0/v1.19.0: debug-key signiert, manueller Installations-Flow über die App.
+
 ## v1.19.0 — 2026-12-24 (Release über dieses Repo, Freigabe Simon per Telegram)
 - `latest.json` + `releases/SchniedyFy-v1.19.0-debug.apk` (SHA-256 in
   latest.json gepflegt; versionCode 28, versionName 1.19.0 per aapt2 verifiziert).
