@@ -3,6 +3,13 @@
 Release-Historie für dieses Repo (APK + `latest.json`). Verfahren: siehe
 `UPDATE-VERFAHREN.md`. **Keine APK ohne Freigabe von Simon veröffentlichen.**
 
+## v1.3 — 2026-12-25 (Release über dieses Repo, Freigabe Simon per Telegram)
+- `latest.json` + `releases/SchniediFy-v1.3-debug.apk` (versionCode 36, versionName 1.3 per `aapt2 dump badging` verifiziert; SHA-256 in `latest.json`).
+- Inhalt gegenüber v1.21.4: **Künstler- und Albumübersicht** — YouTube-Music-Suche (`YoutubeMusicSearchExtractor`, Filter `music_artists`/`music_albums`/`music_songs`): Künstler-Karten in der Suche (parallel zur Song-Suche), Künstlerseite mit Avatar, Abonnenten, Beschreibung, Beliebte Titel und Album-Raster (Alben / Singles & EPs nach Track-Anzahl; Erscheinungsjahre liefert NewPipeExtractor v0.27.1 nicht), Album-Detail mit Abspielen, Warteschlange, Playlist und Einzel-Downloads. „Künstler ansehen“ im ⋮-Menü aller Titel.
+- Quelle: Tag `v1.3` im Repo `CaptnUseless/schniedify` (Commit 41a0d91; Funktions-Commits a7e0e2b + 7345937).
+- Am Redmi (Testgerät Nr. 2) verifiziert: Linkin Park (209 Mio. Subs, Alben mit echten Track-Anzahlen, „From Zero“ abspielen → PLAYING), Queen per ⋮-Menü → Künstlerseite. Debug-Build mit demselben Debug-Keystore → In-Place-Update möglich.
+
+
 ## v1.21.4 — 2026-12-25 (Release über dieses Repo, Freigabe Simon per Telegram)
 - `latest.json` + `releases/SchniediFy-v1.21.4-debug.apk` (SHA-256 `5e6daa5b9416e509b101b0392e0b84ca34f57533fe0ddae29deabd50bef09f8e`; versionCode 34, versionName 1.21.4 per `aapt2 dump badging` verifiziert).
 - Inhalt gegenüber v1.20.0: **YouTube-Links als App-Auswahl** — Intent-Filter für `youtube.com`/`music.youtube.com`/`m.youtube.com` (`/watch`, `/shorts/`, `/live/`, `/embed/`, `/v/`), `youtu.be` und `vnd.youtube` (ohne `autoVerify`, damit Android die Auswahl zeigt); `YoutubeLink.kt` parst die Video-ID, `MainActivity` spielt sie über `onCreate`/`onNewIntent` ab (Metadaten best-effort, Fallback per ID). Einstellungen → „YOUTUBE-LINKS“ mit Einmal-Schritt (YouTube → „Nicht zulassen“, SchniediFy → „Immer fragen“; Package-Visibility-Fix via `<queries>` für `com.google.android.youtube`). Einstellungen-Beschreibungen gekürzt, Such-Hint auf „Youtube Suche“ reduziert.

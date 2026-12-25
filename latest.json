@@ -1,9 +1,9 @@
 {
-  "versionName": "1.21.4",
-  "versionCode": 34,
-  "apk": "releases/SchniediFy-v1.21.4-debug.apk",
-  "sha256": "5e6daa5b9416e509b101b0392e0b84ca34f57533fe0ddae29deabd50bef09f8e",
-  "sizeBytes": 27478828,
+  "versionName": "1.3",
+  "versionCode": 36,
+  "apk": "releases/SchniediFy-v1.3-debug.apk",
+  "sha256": "bf3f945bd810e15ef6f33be9bf43a5f51d90c7df3b3b67e4aeb8bcc4bbb635ed",
+  "sizeBytes": 27544360,
   "released": "2026-12-25",
-  "notes": "YouTube-Links: App-Auswahl YouTube vs. SchniediFy (Intent-Filter für watch/shorts/live/youtu.be, Einstellungen → YOUTUBE-LINKS). Einstellungen und Suchfeld gekürzt (Such-Hint: „Youtube Suche“)."
+  "notes": "Künstler- und Albumübersicht: Suche zeigt Künstler-Karten, Künstlerseite mit Alben/Singles & EPs und Beliebten Titeln, Album-Detail mit Abspielen/Warteschlange/Playlist. „Künstler ansehen“ im ⋮-Menü aller Titel."
 }
