@@ -1,9 +1,9 @@
 {
-  "versionName": "1.20.0",
-  "versionCode": 29,
-  "apk": "releases/SchniediFy-v1.20.0-debug.apk",
-  "sha256": "bfeebc1cc74ebf97ce86139a14912b596e7aa475ec724f2ee694f06f8f64e5a9",
-  "sizeBytes": 27461792,
-  "released": "2026-12-24",
-  "notes": "Kleines grünes „i“-Badge am Zahnrad, wenn ein Update verfügbar ist. Update-Check läuft jetzt schon beim App-Start (bisher erst beim Öffnen der Einstellungen)."
+  "versionName": "1.21.4",
+  "versionCode": 34,
+  "apk": "releases/SchniediFy-v1.21.4-debug.apk",
+  "sha256": "5e6daa5b9416e509b101b0392e0b84ca34f57533fe0ddae29deabd50bef09f8e",
+  "sizeBytes": 27478828,
+  "released": "2026-12-25",
+  "notes": "YouTube-Links: App-Auswahl YouTube vs. SchniediFy (Intent-Filter für watch/shorts/live/youtu.be, Einstellungen → YOUTUBE-LINKS). Einstellungen und Suchfeld gekürzt (Such-Hint: „Youtube Suche“)."
 }
