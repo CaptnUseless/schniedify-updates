@@ -1,9 +1,9 @@
 {
-  "versionName": "1.9.2",
-  "versionCode": 44,
-  "apk": "releases/SchniediFy-v1.9.2-debug.apk",
-  "sha256": "0a4a1f55db1573534a95a2a1f8ec380b561848ad0ef92b1a55f6b76bf4d43af6",
-  "sizeBytes": 27560748,
+  "versionName": "1.9.3",
+  "versionCode": 45,
+  "apk": "releases/SchniediFy-v1.9.3-debug.apk",
+  "sha256": "1f6bd1d264e3ee5060a8c38d5acea6c437223866d666db3b4716df0a70bbce7f",
+  "sizeBytes": 27560128,
   "released": "2026-12-26",
-  "notes": "Equalizer entfernt (v1.9.1-Revert). Einstellungen öffnen weiterhin zugeklappt."
+  "notes": "Self-Installer entfernt (Play-Protect meldete schädliche Software) - Updates jetzt per Browser-Download."
 }
