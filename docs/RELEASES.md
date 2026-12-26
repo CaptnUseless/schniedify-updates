@@ -62,3 +62,10 @@ Release-Historie für dieses Repo (APK + `latest.json`). Verfahren: siehe
   „Jetzt installieren" (System-Installer; `REQUEST_INSTALL_PACKAGES`).
 - `UpdateStore.kt`, `file_paths.xml` (FileProvider `cacheDir/update/`).
 - Debug-Build; Signatur muss zu allen späteren Updates passen (Debug-key).
+## v1.12.0 — 2026-12-26
+- Equalizer wiederhergestellt (aus v1.9.1/vc43, lokalisiert DE/EN/FR):
+  Einstellungen → Equalizer, 5 Bänder (−15 … +15 dB), Presets, live am
+  ExoPlayer (Framework-Equalizer), persistiert.
+- Enthält v1.11.0 (vc47): In-App-Installer statt Browser-Download.
+- `latest.json` + `releases/SchniediFy-v1.12.0-debug.apk` (SHA-256 in
+  latest.json gepflegt). Debug-Build, persistenter Debug-Keystore.

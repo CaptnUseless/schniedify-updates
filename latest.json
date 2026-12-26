@@ -1,9 +1,9 @@
 {
-  "versionName": "1.10.0",
-  "versionCode": 46,
-  "apk": "releases/SchniediFy-v1.10.0-debug.apk",
-  "sha256": "87836e6937273694cca67a6b6f69407cec75da2622ad63257967a4d77dc1fd12",
-  "sizeBytes": 28433710,
+  "versionName": "1.12.0",
+  "versionCode": 48,
+  "apk": "releases/SchniediFy-v1.12.0-debug.apk",
+  "sha256": "2e4270d3ad61574ce91523ef2ed73fd299597d19c2b267fa40b50fc1fc15a280",
+  "sizeBytes": 27678568,
   "released": "2026-12-26",
-  "notes": "Mehrsprachigkeit: Deutsch, English und Français umschaltbar in den Einstellungen (Allgemein → Sprache)."
+  "notes": "Equalizer wieder da: 5 Baender, Presets, live in den Einstellungen. Plus In-App-Installer (v1.11.0) statt Browser-Download."
 }
