@@ -1,9 +1,9 @@
 {
-  "versionName": "2.0.0",
-  "versionCode": 49,
-  "apk": "releases/SchniediFy-v2.0.0-debug.apk",
-  "sha256": "1d605b23396b09bc95eef0cad8319df042dab7702f218bf7df2edd64150af704",
-  "sizeBytes": 27678568,
+  "versionName": "2.1.2",
+  "versionCode": 52,
+  "apk": "releases/SchniediFy-v2.1.2-debug.apk",
+  "sha256": "decd605ed165d5489eb2f695879b9d310b04f5a60e37f828ac0460f4d81f0411",
+  "sizeBytes": 27732544,
   "released": "2026-12-26",
-  "notes": "SchniediFy 2.0: Equalizer wieder da (5 Baender, Presets) + In-App-Installer statt Browser-Download."
+  "notes": "Backup + Restore (Playlists + Einstellungen) und Album-Fix: Cover + Buttons scrollen beim Runterscrollen weg, Buttons in 2 Reihen mit voll sichtbaren Texten."
 }

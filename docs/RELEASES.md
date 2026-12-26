@@ -1,4 +1,11 @@
 # SchniediFy Releases
+## v2.1.2 — 2026-12-26 (Release über dieses Repo, Freigabe Simon per Telegram)
+- `latest.json` + `releases/SchniediFy-v2.1.2-debug.apk` (versionCode 52, versionName 2.1.2 per `aapt2 dump badging` verifiziert; SHA-256 `decd605ed165d5489eb2f695879b9d310b04f5a60e37f828ac0460f4d81f0411`, 27732544 Bytes).
+- Inhalt gegenüber v2.0.0 (vc49): **Backup + Restore** — `BackupStore` sichert Playlists + alle `settings`-Prefs als JSON (SAF-Ordner aus den Einstellungen oder `filesDir/backup/`), Restore per Dokumenten-Picker; Downloads werden bewusst nicht gesichert. Dazu **Code-Aufräumung**: `MainActivity.kt` blockweise aufgeteilt in `Theme.kt` + `ui/`-Pakete, totes `QueueSheet`/`KamonPlaybackService` entfernt. Und **Album-Header**: Cover + Buttons scrollen beim Runterscrollen weg (eine `LazyColumn`); die drei Aktions-Buttons stehen jetzt in zwei Reihen (Abspielen volle Breite, Warteschlange + Playlist nebeneinander), damit die Labels nicht mehr gekürzt werden.
+- Quelle: Tag `v2.1.2` im Repo `CaptnUseless/schniedify` (Commit b3187d0).
+- Am Redmi (Testgerät Nr. 2) verifiziert: Backup-Button → Datei mit Format-Marker, 2 Playlists + 11 Settingsschlüsseln; Album (FR, längste Labels): Buttons einzeilig mit vollem Text, erster Song direkt darunter, nach Swipe Header weg. Restore-Picker und SAF-Ordnerwahl noch nicht gerätgetestet. Debug-Build mit demselben Debug-Keystore → In-Place-Update möglich.
+
+
 ## v1.10.0 — 2026-12-26 (Release über dieses Repo, Freigabe Simon per Telegram)
 - `latest.json` + `releases/SchniediFy-v1.10.0-debug.apk` (versionCode 46, versionName 1.10.0).
 - Inhalt gegenüber v1.9.3: **Mehrsprachigkeit DE/EN/FR** — alle UI-Texte als Android-String-Ressourcen (`values`/`values-en`/`values-fr`, ~180 Strings), Sprachauswahl in den Einstellungen (Gruppe „Allgemein“ → System/Deutsch/English/Français, Persistenz in `settings.xml`, sofortiger Wechsel per `recreate()`/`attachBaseContext`). Lokalisiert u. a. Tabs, Suche, Künstler/Album, Playlists (Favoriten/Zuletzt gehört), Downloads, Player, Einstellungen, Update-Sektion, Fehlermeldungen (Player/Stores) und Android-Auto-Browse-Titel. Logs bleiben Deutsch.
