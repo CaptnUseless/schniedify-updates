@@ -1,9 +1,9 @@
 {
-  "versionName": "1.9.3",
-  "versionCode": 45,
-  "apk": "releases/SchniediFy-v1.9.3-debug.apk",
-  "sha256": "1f6bd1d264e3ee5060a8c38d5acea6c437223866d666db3b4716df0a70bbce7f",
-  "sizeBytes": 27560128,
+  "versionName": "1.10.0",
+  "versionCode": 46,
+  "apk": "releases/SchniediFy-v1.10.0-debug.apk",
+  "sha256": "87836e6937273694cca67a6b6f69407cec75da2622ad63257967a4d77dc1fd12",
+  "sizeBytes": 28433710,
   "released": "2026-12-26",
-  "notes": "Self-Installer entfernt (Play-Protect meldete schädliche Software) - Updates jetzt per Browser-Download."
+  "notes": "Mehrsprachigkeit: Deutsch, English und Français umschaltbar in den Einstellungen (Allgemein → Sprache)."
 }

@@ -1,4 +1,10 @@
 # SchniediFy Releases
+## v1.10.0 — 2026-12-26 (Release über dieses Repo, Freigabe Simon per Telegram)
+- `latest.json` + `releases/SchniediFy-v1.10.0-debug.apk` (versionCode 46, versionName 1.10.0).
+- Inhalt gegenüber v1.9.3: **Mehrsprachigkeit DE/EN/FR** — alle UI-Texte als Android-String-Ressourcen (`values`/`values-en`/`values-fr`, ~180 Strings), Sprachauswahl in den Einstellungen (Gruppe „Allgemein“ → System/Deutsch/English/Français, Persistenz in `settings.xml`, sofortiger Wechsel per `recreate()`/`attachBaseContext`). Lokalisiert u. a. Tabs, Suche, Künstler/Album, Playlists (Favoriten/Zuletzt gehört), Downloads, Player, Einstellungen, Update-Sektion, Fehlermeldungen (Player/Stores) und Android-Auto-Browse-Titel. Logs bleiben Deutsch.
+- Quelle: Tag `v1.10.0` im Repo `CaptnUseless/schniedify` (Commit 0216612).
+- Am Redmi (Testgerät Nr. 2) per UI-Automation verifiziert: EN-Tap → komplette UI Englisch (Tabs, Suche, „Based on …“), Sprache in `settings.xml` persistiert; FR-Tap → „Recherche“, „Vous aimerez peut-être“, „Basé sur …“. Finaler Build crashfrei. Debug-Build mit demselben Debug-Keystore → In-Place-Update möglich.
+
 
 Release-Historie für dieses Repo (APK + `latest.json`). Verfahren: siehe
 `UPDATE-VERFAHREN.md`. **Keine APK ohne Freigabe von Simon veröffentlichen.**
