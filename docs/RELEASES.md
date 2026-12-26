@@ -69,3 +69,10 @@ Release-Historie für dieses Repo (APK + `latest.json`). Verfahren: siehe
 - Enthält v1.11.0 (vc47): In-App-Installer statt Browser-Download.
 - `latest.json` + `releases/SchniediFy-v1.12.0-debug.apk` (SHA-256 in
   latest.json gepflegt). Debug-Build, persistenter Debug-Keystore.
+
+## v2.0.0 — 2026-12-26
+- Umbenennung von v1.12.0/vc48 auf **2.0** (nur Versionsnummern: vc49,
+  versionName 2.0.0). Inhalt unverändert: Equalizer (5 Bänder, Presets,
+  live) + In-App-Installer.
+- `latest.json` + `releases/SchniediFy-v2.0.0-debug.apk` (SHA-256 in
+  latest.json gepflegt).
