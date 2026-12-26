@@ -1,9 +1,9 @@
 {
-  "versionName": "1.4",
-  "versionCode": 37,
-  "apk": "releases/SchniediFy-v1.4-debug.apk",
-  "sha256": "d42ef3943c563b41c067adb72b601f20bed2dc881aa7339fc6d0852231d91ff5",
-  "sizeBytes": 27926569,
+  "versionName": "1.9.2",
+  "versionCode": 44,
+  "apk": "releases/SchniediFy-v1.9.2-debug.apk",
+  "sha256": "0a4a1f55db1573534a95a2a1f8ec380b561848ad0ef92b1a55f6b76bf4d43af6",
+  "sizeBytes": 27560748,
   "released": "2026-12-26",
-  "notes": "Künstler-Zeile in den Suchergebnissen scrollt beim Runterscrollen nach oben weg (Künstler + Songs in einer gemeinsamen Liste). Ladezeit: Startpuffer verkürzt (2,5 s → 1,0 s)."
+  "notes": "Equalizer entfernt (v1.9.1-Revert). Einstellungen öffnen weiterhin zugeklappt."
 }
