@@ -1,9 +1,9 @@
 {
-  "versionName": "1.3",
-  "versionCode": 36,
-  "apk": "releases/SchniediFy-v1.3-debug.apk",
-  "sha256": "bf3f945bd810e15ef6f33be9bf43a5f51d90c7df3b3b67e4aeb8bcc4bbb635ed",
-  "sizeBytes": 27544360,
-  "released": "2026-12-25",
-  "notes": "Künstler- und Albumübersicht: Suche zeigt Künstler-Karten, Künstlerseite mit Alben/Singles & EPs und Beliebten Titeln, Album-Detail mit Abspielen/Warteschlange/Playlist. „Künstler ansehen“ im ⋮-Menü aller Titel."
+  "versionName": "1.4",
+  "versionCode": 37,
+  "apk": "releases/SchniediFy-v1.4-debug.apk",
+  "sha256": "d42ef3943c563b41c067adb72b601f20bed2dc881aa7339fc6d0852231d91ff5",
+  "sizeBytes": 27926569,
+  "released": "2026-12-26",
+  "notes": "Künstler-Zeile in den Suchergebnissen scrollt beim Runterscrollen nach oben weg (Künstler + Songs in einer gemeinsamen Liste). Ladezeit: Startpuffer verkürzt (2,5 s → 1,0 s)."
 }

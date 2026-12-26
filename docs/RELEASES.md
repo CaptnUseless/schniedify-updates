@@ -3,6 +3,12 @@
 Release-Historie für dieses Repo (APK + `latest.json`). Verfahren: siehe
 `UPDATE-VERFAHREN.md`. **Keine APK ohne Freigabe von Simon veröffentlichen.**
 
+## v1.4 — 2026-12-26 (Release über dieses Repo, Freigabe Simon per Telegram)
+- `latest.json` + `releases/SchniediFy-v1.4-debug.apk` (versionCode 37, versionName 1.4 per `aapt2 dump badging` verifiziert; SHA-256 `d42ef3943c563b41c067adb72b601f20bed2dc881aa7339fc6d0852231d91ff5`).
+- Inhalt gegenüber v1.3: **Künstler-Zeile in den Suchergebnissen scrollt beim Runterscrollen nach oben weg** — Künstler + Songs jetzt in einer gemeinsamen `LazyColumn` statt festem Block über einer separaten Song-Liste, sodass die Ergebnisliste die volle Höhe bekommt. Dazu **Lade-Latenz A**: `LoadControl` Startpuffer 2,5 s → 1,0 s, Rebuffer-Puffer 1,5 s → 0,5 s (Min-/Max-Puffer 15/50 s und Ziel-Puffer 2 MiB unverändert).
+- Quelle: Tag `v1.4` im Repo `CaptnUseless/schniedify` (Commit 6afe9a9).
+- Am Redmi (Testgerät Nr. 2) verifiziert: Suche „Queen“ — Künstler-Zeile vor dem Scrollen sichtbar, nach zwei Swipes weg (0 Treffer im UI-Dump), weitere Song-Zeilen im Viewport. Debug-Build mit demselben Debug-Keystore → In-Place-Update möglich.
+
 ## v1.3 — 2026-12-25 (Release über dieses Repo, Freigabe Simon per Telegram)
 - `latest.json` + `releases/SchniediFy-v1.3-debug.apk` (versionCode 36, versionName 1.3 per `aapt2 dump badging` verifiziert; SHA-256 in `latest.json`).
 - Inhalt gegenüber v1.21.4: **Künstler- und Albumübersicht** — YouTube-Music-Suche (`YoutubeMusicSearchExtractor`, Filter `music_artists`/`music_albums`/`music_songs`): Künstler-Karten in der Suche (parallel zur Song-Suche), Künstlerseite mit Avatar, Abonnenten, Beschreibung, Beliebte Titel und Album-Raster (Alben / Singles & EPs nach Track-Anzahl; Erscheinungsjahre liefert NewPipeExtractor v0.27.1 nicht), Album-Detail mit Abspielen, Warteschlange, Playlist und Einzel-Downloads. „Künstler ansehen“ im ⋮-Menü aller Titel.
