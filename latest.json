@@ -1,9 +1,9 @@
 {
-  "versionName": "2.1.4",
-  "versionCode": 54,
-  "apk": "releases/SchniediFy-v2.1.4-debug.apk",
-  "sha256": "a539c59aa934d6a4827582f490927fcfe47baacbc0eac219c82e340f0e81e23f",
-  "sizeBytes": 27750496,
+  "versionName": "2.1.5",
+  "versionCode": 55,
+  "apk": "releases/SchniediFy-v2.1.5-debug.apk",
+  "sha256": "ab9d963a0dcf927f3c1c0b47926204185282dba24c466f064931251a8a0c899c",
+  "sizeBytes": 27750500,
   "released": "2026-12-28",
-  "notes": "Test-Release zum Pruefen des Update-Popups beim App-Start (nur Versionsbump, keine Funktionsaenderung)."
+  "notes": "Update-Popup jetzt bei jedem App-Start solange ein Update ansteht: „Später“ schiebt nur bis zum nächsten Start auf (kein persistentes Snooze mehr)."
 }
