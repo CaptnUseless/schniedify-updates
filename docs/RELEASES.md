@@ -1,4 +1,10 @@
 # SchniediFy Releases
+## v2.1.3 — 2026-12-28 (Release über dieses Repo, Freigabe Simon)
+- `latest.json` + `releases/SchniediFy-v2.1.3-debug.apk` (versionCode 53, versionName 2.1.3 per `aapt2 dump badging` verifiziert; SHA-256 `d42bc09ddabc44a3eeda4adb27cbb9ae2514aba94eea39f3597c96c2f1e6a9bf`, 27750496 Bytes).
+- Inhalt gegenüber v2.1.2: **Update-Popup beim App-Start** — `UpdatePromptDialog` in `ui/MainScreen.kt` folgt dem `UpdateStore`-State (Available → „Herunterladen & installieren“ / „Später“, Downloading → Fortschritt, ReadyToInstall → „Jetzt installieren“); „Später“ persistent pro versionCode (`UpdateStore.snooze()`). Badge + Update-Sektion unverändert.
+- Quelle: Commit `2b7a861` im Repo `CaptnUseless/schniedify` (kein Tag gesetzt). Build verifiziert (BUILD SUCCESSFUL); Gerätestest offen (kein Gerät verbunden). Debug-Build mit demselben Debug-Keystore → In-Place-Update möglich.
+
+
 ## v2.1.2 — 2026-12-26 (Release über dieses Repo, Freigabe Simon per Telegram)
 - `latest.json` + `releases/SchniediFy-v2.1.2-debug.apk` (versionCode 52, versionName 2.1.2 per `aapt2 dump badging` verifiziert; SHA-256 `decd605ed165d5489eb2f695879b9d310b04f5a60e37f828ac0460f4d81f0411`, 27732544 Bytes).
 - Inhalt gegenüber v2.0.0 (vc49): **Backup + Restore** — `BackupStore` sichert Playlists + alle `settings`-Prefs als JSON (SAF-Ordner aus den Einstellungen oder `filesDir/backup/`), Restore per Dokumenten-Picker; Downloads werden bewusst nicht gesichert. Dazu **Code-Aufräumung**: `MainActivity.kt` blockweise aufgeteilt in `Theme.kt` + `ui/`-Pakete, totes `QueueSheet`/`KamonPlaybackService` entfernt. Und **Album-Header**: Cover + Buttons scrollen beim Runterscrollen weg (eine `LazyColumn`); die drei Aktions-Buttons stehen jetzt in zwei Reihen (Abspielen volle Breite, Warteschlange + Playlist nebeneinander), damit die Labels nicht mehr gekürzt werden.
