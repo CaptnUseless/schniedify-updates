@@ -1,9 +1,9 @@
 {
-  "versionName": "2.1.3",
-  "versionCode": 53,
-  "apk": "releases/SchniediFy-v2.1.3-debug.apk",
-  "sha256": "d42bc09ddabc44a3eeda4adb27cbb9ae2514aba94eea39f3597c96c2f1e6a9bf",
+  "versionName": "2.1.4",
+  "versionCode": 54,
+  "apk": "releases/SchniediFy-v2.1.4-debug.apk",
+  "sha256": "a539c59aa934d6a4827582f490927fcfe47baacbc0eac219c82e340f0e81e23f",
   "sizeBytes": 27750496,
   "released": "2026-12-28",
-  "notes": "Update-Popup beim App-Start: Bei verfuegarem Update erscheint ein Dialog mit „Herunterladen & installieren“ (Download mit Fortschritt, SHA-256-Pruefung, dann „Jetzt installieren“) oder „Später“ (wird pro Version gemerkt, Badge + Einstellungen bleiben)."
+  "notes": "Test-Release zum Pruefen des Update-Popups beim App-Start (nur Versionsbump, keine Funktionsaenderung)."
 }

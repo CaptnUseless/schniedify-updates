@@ -1,4 +1,10 @@
 # SchniediFy Releases
+## v2.1.4 — 2026-12-28 (Test-Release, Freigabe Simon)
+- `latest.json` + `releases/SchniediFy-v2.1.4-debug.apk` (versionCode 54, versionName 2.1.4 per `aapt2 dump badging` verifiziert; SHA-256 `a539c59aa934d6a4827582f490927fcfe47baacbc0eac219c82e340f0e81e23f`, 27750496 Bytes).
+- Nur Versionsbump gegenüber v2.1.3 — kein Funktionswechsel. Zweck: Update-Popup beim App-Start auf installierten vc53-Builds kontrollieren.
+- Quelle: Commit `bb6c8ce` im Repo `CaptnUseless/schniedify`. Debug-Build mit demselben Debug-Keystore → In-Place-Update möglich.
+
+
 ## v2.1.3 — 2026-12-28 (Release über dieses Repo, Freigabe Simon)
 - `latest.json` + `releases/SchniediFy-v2.1.3-debug.apk` (versionCode 53, versionName 2.1.3 per `aapt2 dump badging` verifiziert; SHA-256 `d42bc09ddabc44a3eeda4adb27cbb9ae2514aba94eea39f3597c96c2f1e6a9bf`, 27750496 Bytes).
 - Inhalt gegenüber v2.1.2: **Update-Popup beim App-Start** — `UpdatePromptDialog` in `ui/MainScreen.kt` folgt dem `UpdateStore`-State (Available → „Herunterladen & installieren“ / „Später“, Downloading → Fortschritt, ReadyToInstall → „Jetzt installieren“); „Später“ persistent pro versionCode (`UpdateStore.snooze()`). Badge + Update-Sektion unverändert.
