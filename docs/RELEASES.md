@@ -1,4 +1,10 @@
 # SchniediFy Releases
+## v2.1.6 — 2026-12-28 (Test-Release, Freigabe Simon)
+- `latest.json` + `releases/SchniediFy-v2.1.6-debug.apk` (versionCode 56, versionName 2.1.6 per `aapt2 dump badging` verifiziert; SHA-256 `b3a9282d63716429e6e08ad0c2ab3f51b331a3b1399fe89794c4175b2f71c4cd`, 27750496 Bytes).
+- Nur Versionsbump gegenüber v2.1.5 — kein Funktionswechsel. Zweck: Update-Popup erneut auf installierten vc55-Builds kontrollieren.
+- Quelle: Commit `9e9097b` im Repo `CaptnUseless/schniedify`. Debug-Build mit demselben Debug-Keystore → In-Place-Update möglich.
+
+
 ## v2.1.5 — 2026-12-28 (Release über dieses Repo, Freigabe Simon)
 - `latest.json` + `releases/SchniediFy-v2.1.5-debug.apk` (versionCode 55, versionName 2.1.5 per `aapt2 dump badging` verifiziert; SHA-256 `ab9d963a0dcf927f3c1c0b47926204185282dba24c466f064931251a8a0c899c`, 27750500 Bytes).
 - Verhalten gegenüber v2.1.4: **Update-Popup bei jedem Kaltstart**, solange ein Update ansteht. „Später“ verwirft das Popup nur für die laufende Session (`remember` in `MainScreen`); das persistente Snooze (`UpdateStore.snooze()`/`isSnoozed()`) ist entfernt.
