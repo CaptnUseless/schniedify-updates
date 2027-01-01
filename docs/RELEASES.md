@@ -1,4 +1,10 @@
 # SchniediFy Releases
+
+## v2.1.7 — 2027-01-01 (Release über dieses Repo, Freigabe Simon)
+- `latest.json` + `releases/SchniediFy-v2.1.7-debug.apk` (versionCode 57, versionName 2.1.7 per `aapt2 dump badging` verifiziert; SHA-256 `27b50885080590fcefcdb4fc415cd32db88e14790a74e0226a066c27f398f742`, 27772028 Bytes).
+- Inhalt gegenüber v2.1.6: **Designfarben im Menü** — Einstellungen → „Erscheinungsbild“: Hintergrund, Schrift und Akzent per Preset oder Hex-Wert (#RRGGBB), Live-Vorschau, Standardfarben wiederherstellen. Hintergrund und Schrift dürfen nicht gleich/zu ähnlich sein: Kontrast-Prüfung in `SettingsStore` (gleiche RGB-Farbe oder Kontrast < 1,8 wird abgelehnt), dynamisches ColorScheme in `Theme.kt`, persistiert in den `settings`-Prefs.
+- Quelle: Commit `f928b65` im Repo `CaptnUseless/schniedify`. Von Simon getestet („Ja läuft“). Debug-Build mit demselben Debug-Keystore → In-Place-Update möglich.
+
 ## v2.1.6 — 2026-12-28 (Test-Release, Freigabe Simon)
 - `latest.json` + `releases/SchniediFy-v2.1.6-debug.apk` (versionCode 56, versionName 2.1.6 per `aapt2 dump badging` verifiziert; SHA-256 `b3a9282d63716429e6e08ad0c2ab3f51b331a3b1399fe89794c4175b2f71c4cd`, 27750496 Bytes).
 - Nur Versionsbump gegenüber v2.1.5 — kein Funktionswechsel. Zweck: Update-Popup erneut auf installierten vc55-Builds kontrollieren.

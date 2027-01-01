@@ -1,9 +1,9 @@
 {
-  "versionName": "2.1.6",
-  "versionCode": 56,
-  "apk": "releases/SchniediFy-v2.1.6-debug.apk",
-  "sha256": "b3a9282d63716429e6e08ad0c2ab3f51b331a3b1399fe89794c4175b2f71c4cd",
-  "sizeBytes": 27750496,
-  "released": "2026-12-28",
-  "notes": "Test-Release zum erneuten Pruefen des Update-Popups beim App-Start (nur Versionsbump, keine Funktionsaenderung)."
+  "versionName": "2.1.7",
+  "versionCode": 57,
+  "apk": "releases/SchniediFy-v2.1.7-debug.apk",
+  "sha256": "27b50885080590fcefcdb4fc415cd32db88e14790a74e0226a066c27f398f742",
+  "sizeBytes": 27772028,
+  "released": "2027-01-01",
+  "notes": "Designfarben im Menü: Einstellungen > Erscheinungsbild — Hintergrund, Schrift und Akzent per Preset oder Hex-Wert (#RRGGBB), Live-Vorschau. Hintergrund und Schrift dürfen nicht gleich/zu ähnlich sein (Kontrast-Prüfung), unleserliche Kombinationen werden abgelehnt."
 }
